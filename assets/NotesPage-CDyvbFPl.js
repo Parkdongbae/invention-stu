@@ -1,4 +1,4 @@
-import{a as c,r,j as e,c as T,E as g,M as D,C as E,d as M,X as B,t as l}from"./index-DeVjjwyj.js";import{d as b}from"./csv-DARQbPEt.js";import"./pdf-libs-BBNLH5Qu.js";const v=s=>new Date(s).toLocaleString("ko-KR"),L=s=>new Date(s).toLocaleDateString("ko-KR").replace(/\.\s?/g,"").trim(),u=s=>`# ${s.title.trim()||"무제 노트"}
+import{a as c,r,j as e,c as T,E as g,M as D,C as E,d as M,X as B,t as l}from"./index-BbXdAzdQ.js";import{d as b}from"./csv-DARQbPEt.js";import"./pdf-libs-CN0VXuek.js";const v=s=>new Date(s).toLocaleString("ko-KR"),L=s=>new Date(s).toLocaleDateString("ko-KR").replace(/\.\s?/g,"").trim(),u=s=>`# ${s.title.trim()||"무제 노트"}
 
 ${s.content}
 `,R=s=>`# 발명 노트 모음
